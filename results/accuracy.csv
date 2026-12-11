@@ -1,0 +1,5 @@
+epoch,sensor,overall_accuracy_pct,kappa
+1984,Landsat 5 TM,77.78,0.710
+2000,Landsat 7 ETM+,90.00,0.851
+2011,Landsat 7 ETM+,91.67,0.883
+2024,Landsat 8/9 OLI,84.44,0.784

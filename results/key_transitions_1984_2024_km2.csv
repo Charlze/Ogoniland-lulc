@@ -1,0 +1,9 @@
+from_1984,to_2024,area_km2
+Forest,Forest (persisted),214.93
+Forest,Farmland,49.74
+Forest,Grassland/Shrub,47.52
+Forest,Built-up,17.34
+Forest,Water,5.49
+Grassland/Shrub,Forest,147.58
+Grassland/Shrub,Farmland,135.18
+Grassland/Shrub,Built-up,55.40
